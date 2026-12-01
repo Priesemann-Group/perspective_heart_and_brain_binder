@@ -1,5 +1,5 @@
 # Nonlinear Dynamics of Heart and Brain
-This repository provides a notebook to explore the basic concepts of nonlinear dynamics of heart and brain. It is executable in the browser, without having to install an environment locally on your 
+This repository provides a notebook to explore the basic concepts of nonlinear dynamics of heart and brain (see the corresponding preprint on [arXiv](https://arxiv.org/abs/2611.06618)). It is executable in the browser, without having to install an environment locally on your 
 computer.
 
 ### Organisation of the notebook
